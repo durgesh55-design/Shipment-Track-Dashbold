@@ -1,0 +1,63 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shipment Tracker Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="dashboard-container">
+
+    <header>
+      <h1> Shipment Tracker Dashboard</h1>
+    </header>
+
+    <div class="controls">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="SearchShipment ID or Customer Name"
+      />
+
+      <select name="Status" id="statusFilter">
+        <option value="All">All Status</option>
+        <option value="Pending">Pending</option>
+        <option value="In Transit">In Transit</option>
+        <option value="Delivered">Delivered</option>
+      </select>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Shipment ID</th>
+          <th>Customer</th>
+          <th>Route</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="shipmentTable"></tbody>
+    </table>
+
+  </div>
+
+ 
+  <dialog id="shipmentModal">
+    <h3>Shipment Details</h3>
+    <div id="modalContent"></div>
+    <button onclick="closeModal()">Close</button>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html> 
+
+
+
+
